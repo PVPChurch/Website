@@ -180,11 +180,18 @@ content:
         options:
           switcher: false
           media: false
+      - name: servicesHeading
+        label: Heading above the service times
+        type: string
+        required: true
+        default: Join us on Sundays
+        options:
+          maxlength: 60
       - name: services
         label: Sunday services
         type: object
         list: true
-        description: Shown under "Join us on Sundays". Press Add item for another service.
+        description: Shown under the heading above. Press Add item for another service.
         fields:
           - name: time
             label: Time

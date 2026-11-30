@@ -44,7 +44,7 @@ A page can have photos too. Give each one a description of what's in it, for peo
 - **Main photo**: one photo at the top right of the text, with the text running alongside it (on a phone it goes above the text). It's also the picture people see when the page is shared on Facebook or WhatsApp.
 - **More photos**: as many as you like, in columns under the text.
 
-The top of the home page is under **Home page welcome**: the heading, a short welcome, and the **Sunday services** times. If a service time changes, change it there.
+The top of the home page is under **Home page welcome**: the heading, a short welcome, and the **Sunday services** times with the heading above them (*Join us on Sundays*). If a service time changes, change it there.
 
 ## Adding a new page
 

@@ -29,7 +29,7 @@ title: Home
 
   {% if home.services.length %}
   <section class="service-times" aria-labelledby="times-heading">
-    <h2 id="times-heading">Join us on Sundays</h2>
+    <h2 id="times-heading">{{ home.servicesHeading or "Join us on Sundays" }}</h2>
     {%- for service in home.services %}
     <p><strong>{{ service.time }}</strong> {{ service.description }}</p>
     {%- endfor %}
