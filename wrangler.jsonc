@@ -31,5 +31,13 @@
   //   inbox address stays out of this public repo.
   // Secrets survive deploys; plain variables set in the dashboard don't.
 
+  // Preview builds of other branches (`wrangler preview`) don't inherit vars or email
+  // bindings, so they're repeated here. Previews have their own secrets, and CONTACT_TO
+  // isn't one of them, so a preview's contact form shows "not sent" and emails nobody.
+  "previews": {
+    "vars": { "CONTACT_FROM": "website@partickvictoriaparkchurch.uk" },
+    "send_email": [{ "name": "EMAIL" }]
+  },
+
   "observability": { "enabled": true }
 }
