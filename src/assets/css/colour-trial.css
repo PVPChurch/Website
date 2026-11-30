@@ -1,0 +1,90 @@
+/* Colour trial: a bar at the bottom of every page for trying other brand colours.
+   Only on the colour-switcher preview branch; delete this file, colour-trial.js and
+   the two lines in base.njk to remove it.
+
+   Heather is the default in site.css. Each other colour replaces the same tokens,
+   with its background tints made from its own hue. Every accent is at least 7:1
+   against white (so white text on it is AAA) and at least 6.4:1 against its own page
+   background; body text is 12.6:1+, muted text 5.8:1+, footer text 8.8:1+. The focus
+   outlines from site.css stay 5.4:1+ on every background and 4.3:1+ on every accent. */
+
+[data-theme="church-blue"] {
+  --accent: #003057; --accent-dark: #00223d;      /* 13.5:1 on white */
+  --text: #21282e; --muted: #4f5961;
+  --background: #eef1f4; --surface: #fafbfc; --border: #d2dbe2;
+  --footer: #293a47; --on-footer: #e6ecf2;
+}
+[data-theme="ocean"] {
+  --accent: #1d5682; --accent-dark: #143c5b;      /* 7.8:1 on white */
+  --text: #21282e; --muted: #4f5961;
+  --background: #eef1f4; --surface: #fafbfc; --border: #d2dbe2;
+  --footer: #293a47; --on-footer: #e6edf2;
+}
+[data-theme="teal"] {
+  --accent: #0b5f68; --accent-dark: #084349;      /* 7.4:1 on white */
+  --text: #212d2e; --muted: #4f5f61;
+  --background: #eef3f4; --surface: #fafcfc; --border: #d2e0e2;
+  --footer: #294447; --on-footer: #e6f1f2;
+}
+[data-theme="forest"] {
+  --accent: #1f5a3f; --accent-dark: #163f2c;      /* 8.1:1 on white */
+  --text: #212e28; --muted: #4f6159;
+  --background: #eef4f1; --surface: #fafcfb; --border: #d2e2db;
+  --footer: #294739; --on-footer: #e6f2ec;
+}
+[data-theme="moss"] {
+  --accent: #3f5f2c; --accent-dark: #2c431f;      /* 7.3:1 on white */
+  --text: #262e21; --muted: #56614f;
+  --background: #f0f4ee; --surface: #fbfcfa; --border: #d8e2d2;
+  --footer: #344729; --on-footer: #eaf2e6;
+}
+[data-theme="burgundy"] {
+  --accent: #7a2335; --accent-dark: #551825;      /* 9.9:1 on white */
+  --text: #2e2124; --muted: #614f53;
+  --background: #f4eeef; --surface: #fcfafa; --border: #e2d2d6;
+  --footer: #47292f; --on-footer: #f2e6e8;
+}
+[data-theme="rust"] {
+  --accent: #933a1c; --accent-dark: #672914;      /* 7.3:1 on white */
+  --text: #2e2421; --muted: #61544f;
+  --background: #f4efee; --surface: #fcfbfa; --border: #e2d6d2;
+  --footer: #473129; --on-footer: #f2e9e6;
+}
+[data-theme="slate"] {
+  --accent: #3e4a5c; --accent-dark: #2b3440;      /* 9.0:1 on white */
+  --text: #24272b; --muted: #53575d;
+  --background: #eff1f3; --surface: #fbfbfc; --border: #d6d9de;
+  --footer: #2f3641; --on-footer: #e9ebef;
+}
+
+/* The bar itself. It sits over the bottom of the page, so the page gets room for it. */
+body:has(.colour-trial) { padding-bottom: 6rem; }
+.colour-trial {
+  position: fixed; inset: auto 0 0 0; z-index: 20;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem;
+  padding: 0.6rem 1.25rem;
+  background: #ffffff; color: #222222;
+  border-top: 1px solid #c8c8c8;
+  box-shadow: 0 -2px 8px rgb(0 0 0 / 0.12);
+  font-size: 0.85rem; line-height: 1.3;
+}
+.colour-trial p { margin: 0; font-weight: 700; }
+.colour-trial ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.colour-trial button {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  min-height: 2.25rem; padding: 0.3rem 0.65rem;
+  font-size: inherit; font-weight: 600;
+  background: #ffffff; color: #222222;
+  border: 2px solid #c8c8c8; border-radius: 0.4rem;
+}
+.colour-trial button:hover { background: #f2f2f2; border-color: #888888; color: #222222; }
+.colour-trial button[aria-pressed="true"] { border-color: #222222; background: #f2f2f2; }
+.colour-trial button:focus-visible { outline: 3px solid #9a4a00; outline-offset: 2px; }
+.colour-trial .swatch { width: 1.1rem; height: 1.1rem; border-radius: 0.2rem; flex: none; }
+.colour-trial .ratio { color: #555555; font-weight: 400; }
+@media (max-width: 40rem) {
+  body:has(.colour-trial) { padding-bottom: 11rem; }
+  .colour-trial { padding: 0.5rem 0.75rem; }
+  .colour-trial .ratio { display: none; }
+}
+@media print { .colour-trial { display: none; } }

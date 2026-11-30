@@ -21,7 +21,11 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <script type="module" src="/assets/js/watch-live.js"></script></head>
+  <script type="module" src="/assets/js/watch-live.js"></script>
+  {#- Colour trial (preview branch only): set the chosen colour before the page draws, then add the switcher bar. #}
+  <link rel="stylesheet" href="/assets/css/colour-trial.css">
+  <script>try { var c = new URLSearchParams(location.search).get("colour") || localStorage.getItem("colour"); if (c && c !== "heather") document.documentElement.dataset.theme = c; } catch (e) {}</script>
+  <script type="module" src="/assets/js/colour-trial.js"></script></head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
