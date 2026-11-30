@@ -87,10 +87,12 @@ test("a recording that would break the lists fails the build with a clear messag
 });
 
 test("Pages: defaults, and addresses the site already uses", () => {
-  const page = normalisePage({ title: "What's on", inMenu: true, menuOrder: 30 }, "whats-on.md", "whats-on");
+  const page = normalisePage({ title: "What's on", inMenu: true }, "whats-on.md", "whats-on");
   assert.equal(page.url, "/whats-on/");
   assert.equal(page.published, true);
   assert.equal(page.featured, false);
+  assert.equal(page.contactForm, false);
+  assert.equal(normalisePage({ title: "Get in touch" }, "contact.md", "contact").contactForm, true);
   assert.throws(() => normalisePage({ title: "Photos" }, "gallery.md", "gallery"), /already uses \/gallery\//);
   assert.throws(() => normalisePage({ title: "" }, "untitled.md", "untitled"), /no title/);
 });
@@ -124,15 +126,27 @@ test("Pages: photos need a description, and empty rows are ignored", () => {
   );
 });
 
-test("the menu merges fixed sections with Menu Pages in order", () => {
-  const fixed = [{ label: "Home", url: "/", order: 0 }, { label: "Service recordings", url: "/recordings/", order: 10 }];
-  const pages = [
-    normalisePage({ title: "Contact", inMenu: true, menuOrder: 90 }, "c.md", "contact"),
-    normalisePage({ title: "About us", inMenu: true, menuOrder: 20 }, "a.md", "about"),
-    normalisePage({ title: "Christmas", inMenu: false }, "x.md", "christmas"),
-    normalisePage({ title: "Hidden", inMenu: true, published: false }, "h.md", "hidden"),
+test("the menu follows site.json, with unlisted Menu Pages just before the last entry", () => {
+  const menu = [
+    { label: "Home", url: "/" },
+    { url: "/about/" },
+    { url: "/whats-on/" },
+    { label: "Gallery", url: "/gallery/" },
+    { url: "/contact/" },
   ];
-  assert.deepEqual(buildMenu(fixed, pages).map((item) => item.label), ["Home", "Service recordings", "About us", "Contact"]);
+  const pages = [
+    normalisePage({ title: "Contact us", inMenu: true }, "contact.md", "contact"),
+    normalisePage({ title: "Safeguarding", inMenu: true }, "safeguarding.md", "safeguarding"),
+    normalisePage({ title: "About us", inMenu: true }, "about.md", "about"),
+    normalisePage({ title: "Baptisms", inMenu: true }, "baptisms.md", "baptisms"),
+    normalisePage({ title: "What's on", inMenu: false }, "whats-on.md", "whats-on"),
+    normalisePage({ title: "Christmas", inMenu: false }, "christmas.md", "christmas"),
+    normalisePage({ title: "Hidden", inMenu: true, published: false }, "hidden.md", "hidden"),
+  ];
+  assert.deepEqual(
+    buildMenu(menu, pages).map((item) => item.label),
+    ["Home", "About us", "Gallery", "Baptisms", "Safeguarding", "Contact us"],
+  );
 });
 
 test("Series group recordings whose names match", () => {

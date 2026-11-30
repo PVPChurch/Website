@@ -2,9 +2,7 @@
 title: What's on
 summary: Groups and activities through the week, from our Sunday Community Café to the Baby and Toddler Group.
 inMenu: true
-menuOrder: 30
 featured: true
-contactForm: false
 published: true
 photo:
   image: /media/pages/sanctuary-flowers.jpg

@@ -2,9 +2,7 @@
 title: Contact us
 summary: ""
 inMenu: true
-menuOrder: 90
 featured: false
-contactForm: true
 published: true
 photo:
   image: /media/pages/church-at-night.jpg

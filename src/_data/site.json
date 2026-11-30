@@ -21,21 +21,30 @@
     "from": "10:50",
     "until": "12:30"
   },
-  "fixedMenu": [
+  "menu": [
     {
       "label": "Home",
-      "url": "/",
-      "order": 0
+      "url": "/"
     },
     {
       "label": "Service recordings",
-      "url": "/recordings/",
-      "order": 10
+      "url": "/recordings/"
+    },
+    {
+      "url": "/about/"
+    },
+    {
+      "url": "/whats-on/"
+    },
+    {
+      "url": "/garden-church/"
     },
     {
       "label": "Gallery",
-      "url": "/gallery/",
-      "order": 40
+      "url": "/gallery/"
+    },
+    {
+      "url": "/contact/"
     }
   ],
   "recordingsPerPage": 12,

@@ -12,9 +12,11 @@ This page is for the church members who keep the website up to date. Print it ou
 
 ## Signing in
 
-1. Go to **[app.pagescms.org/pvpchurch/website](https://app.pagescms.org/pvpchurch/website)** (there's also an "Editor sign-in" link at the bottom of every page on the website).
-2. Enter your email address and press the sign-in button.
-3. Open the email that arrives and click the link in it. You're now signed in, and in the church website. (If you see a list instead, choose **the church website** from it.)
+1. Click **Editor sign-in** at the bottom of any page on the website. (Or go straight to **[app.pagescms.org/github/PVPChurch/Website](https://app.pagescms.org/github/PVPChurch/Website)**.)
+2. Type your email address and press **Continue with email**. You don't need the GitHub or Google buttons.
+3. An email arrives with a 6-digit code. Type the code in and press **Verify code**. You're now signed in, and in the church website.
+
+The first time, it may ask you to **confirm your details**: type your name and press **Save**.
 
 The first time, you'll need the invitation email you were sent. If you can't find it, ask Andrew to send another.
 
@@ -25,11 +27,11 @@ The website adds each Sunday morning service by itself, on Sunday afternoon, usi
 1. Click **Service recordings**. The newest service is at the top, with an empty title.
 2. Click it, then fill in:
    - **Sermon title**, for example *The Good Shepherd*.
-   - **Bible passage**, for example *John 10:1-18*. If there were two readings, press **Add** and type the second one in the new box.
+   - **Bible passage**, for example *John 10:1-18*. If there were two readings, press **Add item** and type the second one in the new box.
    - **Series**, only if the sermon is part of a series. Type the series name **exactly** as it was written last time (for example *Lent 2026*), so the sermons are grouped together.
 3. Press **Save**.
 
-The website updates about a minute later. If a service hasn't appeared by Sunday evening, you can add it yourself: press **Add an entry**, choose the date, and paste the YouTube link.
+The website updates about a minute later. If a service hasn't appeared by Sunday evening, you can add it yourself: press **Add a service by hand**, choose the date, and paste the YouTube link.
 
 ## Changing a page
 
@@ -46,10 +48,10 @@ The top of the home page is under **Home page welcome**: the heading, a short we
 
 ## Adding a new page
 
-1. Click **Pages**, then **Add an entry**.
-2. Give it a title and write the text.
+1. Click **Pages**, then **New page**.
+2. Give it a title and write the text. The first title you give it also becomes the page's web address (*Christmas services* becomes /christmas-services/). You can change the title later, but the address stays the same.
 3. Choose where it should appear:
-   - **Show in the main menu** for pages that are always there (like *About us*). The **menu position** number decides the order: smaller numbers come first.
+   - **Show in the main menu** for pages that are always there (like *About us*). It goes in the menu just before *Contact us*. If you'd like it somewhere else, ask Andrew.
    - **Feature on the home page** for news and events (like *Christmas services*). Write a one-sentence **summary** for the home page.
 4. Press **Save**.
 
@@ -57,9 +59,9 @@ When an event is over, open its page and switch off **Feature on the home page**
 
 ## Photos
 
-1. Click **Gallery**, then **Add an item**.
+1. Click **Gallery**, then **Add item**.
 2. Choose the photo. Photos straight from a phone are fine.
-3. Write a **caption** (shown under the photo) and a **description** of what's in the photo, for people who can't see it. For example: *Children from Young Church holding up their Easter cards.*
+3. Write a **caption**, shown under the photo. Say what's in it, so it works for people who can't see the photo too. For example: *Children from Young Church holding up their Easter cards.*
 4. Press **Save**.
 
 Please only use photos where everyone in them is happy to be on the website. Ask parents before using photos of children.

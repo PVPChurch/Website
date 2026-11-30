@@ -2,9 +2,7 @@
 title: Garden church
 summary: ""
 inMenu: true
-menuOrder: 35
 featured: false
-contactForm: false
 published: true
 photos:
   - image: /media/pages/garden-church/sweet-peas.jpg

@@ -2,9 +2,7 @@
 title: About us
 summary: ""
 inMenu: true
-menuOrder: 20
 featured: false
-contactForm: false
 published: true
 photo:
   image: /media/pages/eating-together.jpg

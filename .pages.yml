@@ -20,6 +20,8 @@ content:
     path: src/content/recordings
     format: yaml-frontmatter
     filename: "{date}.md"
+    create:
+      label: Add a service by hand
     view:
       fields: [date, sermonTitle, series, published]
       primary: date
@@ -57,7 +59,7 @@ content:
       - name: passages
         label: Bible passage
         type: string
-        description: "For example: John 10:1-18. If there were two readings, press Add and type the second in the new box."
+        description: "For example: John 10:1-18. If there were two readings, press Add item and type the second in the new box."
         list:
           max: 2
         pattern:
@@ -79,6 +81,11 @@ content:
     path: src/content/pages
     format: yaml-frontmatter
     filename: "{primary}.md"
+    create:
+      label: New page
+    operations:
+      # Renaming would change the page's web address, breaking links to it.
+      rename: false
     view:
       fields: [title, inMenu, featured, published]
       primary: title
@@ -136,11 +143,7 @@ content:
         label: Show in the main menu
         type: boolean
         default: false
-        description: For pages that are always there, like About us.
-      - name: menuOrder
-        label: Menu position
-        type: number
-        description: "Smaller numbers come first. Home is 0, Service recordings 10, Gallery 40. Leave a gap so pages can go in between."
+        description: For pages that are always there, like About us. A new menu page goes just before Contact us. Ask Andrew if you'd like it somewhere else.
       - name: featured
         label: Feature on the home page
         type: boolean
@@ -152,11 +155,6 @@ content:
         description: One sentence shown on the home page when this page is featured.
         options:
           maxlength: 200
-      - name: contactForm
-        label: Show the contact form
-        type: boolean
-        default: false
-        description: Adds the contact form at the bottom of this page. Usually only on Contact us.
       - name: published
         label: Published
         type: boolean
@@ -168,6 +166,8 @@ content:
     type: file
     path: src/_data/home.json
     format: json
+    operations:
+      delete: false
     fields:
       - name: heading
         label: Heading
@@ -184,7 +184,7 @@ content:
         label: Sunday services
         type: object
         list: true
-        description: Shown under "Join us on Sundays". Press Add for another service.
+        description: Shown under "Join us on Sundays". Press Add item for another service.
         fields:
           - name: time
             label: Time
@@ -207,6 +207,8 @@ content:
     path: src/_data/gallery.json
     format: json
     list: true
+    operations:
+      delete: false
     fields:
       - name: image
         label: Photo
@@ -216,15 +218,8 @@ content:
           path: src/media/gallery
       - name: caption
         label: Caption
-        type: string
-        required: true
-        description: Shown under the photo.
-        options:
-          maxlength: 140
-      - name: description
-        label: Description, for people who can't see the photo
         type: text
         required: true
-        description: "Say what's in the photo, e.g. Children from Young Church holding up their Easter cards."
+        description: "Shown under the photo. Say what's in it, so it also works for people who can't see the photo, e.g. Children from Young Church holding up their Easter cards."
         options:
-          maxlength: 300
+          maxlength: 200

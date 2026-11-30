@@ -50,10 +50,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addCollection("featured", (api) =>
     api.getFilteredByGlob("src/content/pages/*.md")
       .filter((item) => item.data.entry.published && item.data.entry.featured)
-      .sort((a, b) => a.data.entry.menuOrder - b.data.entry.menuOrder));
+      .sort((a, b) => a.data.entry.title.localeCompare(b.data.entry.title)));
 
   eleventyConfig.addCollection("menu", (api) =>
-    buildMenu(site.fixedMenu, api.getFilteredByGlob("src/content/pages/*.md").map((item) => item.data.entry)));
+    buildMenu(site.menu, api.getFilteredByGlob("src/content/pages/*.md").map((item) => item.data.entry)));
 
   eleventyConfig.addCollection("series", (api) =>
     groupSeries(

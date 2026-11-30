@@ -31,8 +31,8 @@ To check accessibility after a design change, run `npm start`, copy `node_module
 | `src/content/recordings/` | One Markdown file per Service Recording, named by date |
 | `src/content/pages/` | One Markdown file per Page; the file name is its address (`about.md` → `/about/`) |
 | `src/_data/home.json` | The welcome text on the home page |
-| `src/_data/gallery.json` | Gallery photos, captions and descriptions |
-| `src/_data/site.json` | Church details and settings for Maintainers: name, charity number, YouTube channel, Turnstile site key, the Sunday "Watch live" window, menu positions of the fixed sections |
+| `src/_data/gallery.json` | Gallery photos and captions |
+| `src/_data/site.json` | Church details and settings for Maintainers: name, charity number, YouTube channel, Turnstile site key, the Sunday "Watch live" window, the order of the main menu |
 | `src/media/` | Images uploaded by Editors (resized at build time) |
 | `lib/content.js` | The rules for content: what fails the build and what just makes a recording Incomplete |
 | `scripts/import-recordings.js` | Creates Service Recordings from the YouTube channel's feed |

@@ -27,7 +27,7 @@ Any piece of written content on the site that isn't a Service Recording, whether
 _Avoid_: Article, Post, News item
 
 **Menu Page**:
-A Page that appears in the site's main menu, in an order the editors choose.
+A Page that appears in the site's main menu. Editors choose whether a Page is in the menu; Maintainers set the order in `site.json`, and new Menu Pages go just before Contact us.
 _Avoid_: Nav item, Section
 
 **Published**:
@@ -39,7 +39,7 @@ The Sunday morning service as it is being broadcast on YouTube. Once the service
 _Avoid_: Live service, Broadcast
 
 **Gallery**:
-The single place on the site for a small, Editor-chosen set of photos, each with a caption and a description for people who can't see it.
+The single place on the site for a small, Editor-chosen set of photos, each with a caption that says what's in it, for everyone including people who can't see it.
 _Avoid_: Photos page, Album
 
 **Contact Message**:
