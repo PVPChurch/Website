@@ -10,7 +10,9 @@
     </a></h{{ hl }}>
     {#- The Bible Passages if there are any, otherwise the date (already in the link text for screen readers). #}
     {%- if r.passages.length %}
-    <p class="meta">{{ r.passages | join("; ") }}</p>
+    <p class="meta">
+      {%- for passage in r.passages %}<span class="passage">{{ passage }}</span>{% if not loop.last %}; {% endif %}{% endfor -%}
+    </p>
     {%- else %}
     <p class="meta" aria-hidden="true">{{ r.displayDate | replace("Sunday ", "") }}</p>
     {%- endif %}

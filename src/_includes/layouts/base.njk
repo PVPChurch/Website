@@ -8,7 +8,7 @@
   {%- if noindex %}<meta name="robots" content="noindex">{% endif %}
   <link rel="canonical" href="{{ page.url | absoluteUrl(site.url) }}">
   {#- The preview when a page is shared in a message or on social media: a Page's photo, otherwise the church. #}
-  {%- set sharePhoto = entry.photo if (entry and entry.photo) else { image: "/assets/images/church.jpg", description: "The church building on Dumbarton Road." } %}
+  {%- set sharePhoto = entry.photo if (entry and entry.photo) else { image: "/assets/images/church.jpg", description: "The church garden on Dumbarton Road, with picnic tables on the lawn beside the church." } %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.name }}">
   <meta property="og:title" content="{{ site.name if page.url == '/' else (title or entry.title or site.name) }}">
@@ -60,10 +60,6 @@
       <p>
         {{ site.denomination }}<br>
         Scottish Charity No: {{ site.charityNumber }}<br>
-        {%- if page.url == "/" %}
-        {#- Attribution the CC BY-SA licence requires for the home page photo. #}
-        Church photo: <a href="https://commons.wikimedia.org/wiki/File:Partick_South_Parish_Church.jpg">NickGeorge1993</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><br>
-        {%- endif %}
         <a href="https://app.pagescms.org/github/PVPChurch/Website">Editor sign-in</a> · <a href="/editing-guide/">Editing guide</a>
       </p>
     </div>
