@@ -1,12 +1,20 @@
 ---
 title: What's on
-summary: Groups and activities through the week, from our Sunday Community Café to the Baby and Toddler Group.
-inMenu: true
-featured: true
-published: true
 photo:
   image: /media/pages/sanctuary-flowers.jpg
-  description: A flower arrangement of pink and cream roses on a wooden stand, draped with a white cloth with a gold cross, in front of the glass screen into the sanctuary.
+  description: >-
+    A flower arrangement of pink and cream roses on a wooden stand, draped with
+    a white cloth with a gold cross, in front of the glass screen into the
+    sanctuary.
+photos:
+  - image: /media/pages/img-3365.jpeg
+    description: PVP Church at night. "The light shines in the darkness"
+inMenu: true
+featured: true
+summary: >-
+  Groups and activities through the week, from our Sunday Community Café to the
+  Baby and Toddler Group.
+published: true
 ---
 Everything below happens at the church, 259 Dumbarton Road, unless it says otherwise. Everyone is welcome.
 
